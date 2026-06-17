@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ram Bachan Mahato | AI-Powered Social Media Manager</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+  --void:#0b0e11;
+  --void-2:#10141a;
+  --lime:#c8ff3d;
+  --magenta:#ff3d81;
+  --amber:#ffb23d;
+  --ink:#ecf0f3;
+  --muted:#8b93a3;
+  --line:rgba(200,255,61,.16);
+}
+
+*{box-sizing:border-box;}
+
+body{
+  background:var(--void);
+  color:var(--ink);
+  font-family:'Inter',sans-serif;
+  overflow-x:hidden;
+}
+
+h1,h2,h3,.display{
+  font-family:'Chakra Petch',sans-serif;
+  letter-spacing:.01em;
+}
+
+.mono{font-family:'JetBrains Mono',monospace;}
+
+.hero-bg{
+  background:
+    radial-gradient(circle at 15% 0%, rgba(200,255,61,.08), transparent 45%),
+    radial-gradient(circle at 90% 20%, rgba(255,61,129,.07), transparent 45%),
+    var(--void);
+}
+
+.accent-lime{color:var(--lime);}
+.accent-magenta{color:var(--magenta);}
+.accent-amber{color:var(--amber);}
+
+.btn-primary{
+  background:var(--lime);
+  color:#0b0e11;
+  font-family:'Chakra Petch',sans-serif;
+  font-weight:600;
+  letter-spacing:.03em;
+}
+.btn-primary:hover{box-shadow:0 0 0 3px rgba(200,255,61,.18);}
+
+.btn-ghost{
+  border:1px solid rgba(236,240,243,.25);
+  font-family:'Chakra Petch',sans-serif;
+  font-weight:600;
+  letter-spacing:.03em;
+}
+.btn-ghost:hover{border-color:var(--lime);color:var(--lime);}
+
+/* HUD bracket card */
+.bracket{
+  position:relative;
+  background:rgba(255,255,255,.02);
+  border:1px solid rgba(236,240,243,.08);
+  transition:.35s;
+}
+.bracket::before,.bracket::after{
+  content:'';
+  position:absolute;
+  width:18px;height:18px;
+  border-color:var(--lime);
+  opacity:.55;
+  transition:.35s;
+}
+.bracket::before{top:-1px;left:-1px;border-top:2px solid;border-left:2px solid;}
+.bracket::after{bottom:-1px;right:-1px;border-bottom:2px solid;border-right:2px solid;}
+.bracket:hover{transform:translateY(-4px);background:rgba(255,255,255,.035);}
+.bracket:hover::before,.bracket:hover::after{opacity:1;width:26px;height:26px;}
+
+/* status dot */
+.dot{
+  width:8px;height:8px;border-radius:50%;
+  background:var(--lime);
+  box-shadow:0 0 8px var(--lime);
+  animation:pulse 2s infinite;
+}
+@keyframes pulse{0%,100%{opacity:1;}50%{opacity:.35;}}
+
+/* ticker */
+.ticker-track{
+  display:flex;
+  white-space:nowrap;
+  animation:ticker 26s linear infinite;
+}
+@keyframes ticker{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
+@media (prefers-reduced-motion: reduce){
+  .ticker-track{animation:none;}
+}
+
+.nav-shell{
+  background:rgba(11,14,17,.7);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(236,240,243,.08);
+}
+
+input::placeholder, textarea::placeholder{color:#5b6373;}
+input,textarea{
+  background:rgba(255,255,255,.03);
+  border:1px solid rgba(236,240,243,.14);
+  color:var(--ink);
+}
+input:focus,textarea:focus{
+  outline:none;
+  border-color:var(--lime);
+  box-shadow:0 0 0 3px rgba(200,255,61,.12);
+}
+
+.flow-line{
+  height:1px;
+  background:linear-gradient(90deg,transparent,rgba(200,255,61,.4),transparent);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav class="nav-shell fixed top-0 w-full z-50 px-6 py-4 flex items-center justify-between">
+  <div class="mono text-sm tracking-widest accent-lime">[ RBM_ ]</div>
+  <div class="hidden md:flex items-center gap-2 mono text-xs text-gray-400">
+    <span class="dot"></span>
+    <span>AVAILABLE FOR NEW PROJECTS</span>
+  </div>
+  <a href="#contact" class="btn-primary px-5 py-2 rounded text-xs">CONTACT →</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero-bg min-h-screen flex flex-col items-center justify-center px-6 pt-24">
+
+  <div class="text-center max-w-5xl">
+
+    <p class="mono text-xs md:text-sm accent-lime mb-6 tracking-widest" data-aos="fade-up">
+      // SOCIAL MEDIA OPS · AI AUTOMATION · WEB3 GROWTH
+    </p>
+
+    <h1 class="text-4xl sm:text-5xl md:text-7xl font-bold mb-6 text-white" data-aos="zoom-in">
+      RAM BACHAN<br><span class="accent-lime">MAHATO</span>
+    </h1>
+
+    <h2 class="text-lg sm:text-xl md:text-2xl font-semibold mb-6 text-gray-200" data-aos="fade-up" data-aos-delay="100">
+      AI-Powered Social Media Manager
+    </h2>
+
+    <p class="text-base md:text-lg text-gray-400 mb-10 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+      Web3 growth specialist, gaming marketing expert, and community builder —
+      running multi-platform content pipelines on AI automation, end to end.
+    </p>
+
+    <div class="flex flex-wrap justify-center gap-4 mb-14" data-aos="fade-up" data-aos-delay="300">
+      <a href="#about" class="px-8 py-4 rounded btn-primary">View Capabilities</a>
+      <a href="#contact" class="px-8 py-4 rounded btn-ghost">Get In Touch</a>
+    </div>
+
+  </div>
+
+  <!-- HUD stat panel -->
+  <div class="grid grid-cols-3 gap-2 sm:gap-4 md:gap-6 max-w-3xl w-full" data-aos="fade-up" data-aos-delay="350">
+    <div class="bracket px-2 sm:px-4 py-4 sm:py-5 text-center">
+      <div class="mono text-xl sm:text-2xl md:text-3xl accent-lime font-semibold">6+</div>
+      <div class="mono text-[8px] sm:text-[10px] md:text-xs text-gray-500 mt-1 tracking-wider leading-tight">PLATFORMS MANAGED</div>
+    </div>
+    <div class="bracket px-2 sm:px-4 py-4 sm:py-5 text-center">
+      <div class="mono text-xl sm:text-2xl md:text-3xl accent-magenta font-semibold">12</div>
+      <div class="mono text-[8px] sm:text-[10px] md:text-xs text-gray-500 mt-1 tracking-wider leading-tight">AI TOOLS IN STACK</div>
+    </div>
+    <div class="bracket px-2 sm:px-4 py-4 sm:py-5 text-center">
+      <div class="mono text-xl sm:text-2xl md:text-3xl accent-amber font-semibold">24/7</div>
+      <div class="mono text-[8px] sm:text-[10px] md:text-xs text-gray-500 mt-1 tracking-wider leading-tight">AUTOMATED PIPELINE</div>
+    </div>
+  </div>
+
+</section>
+
+<!-- TICKER -->
+<div class="border-y border-white/10 bg-black/30 py-3 overflow-hidden">
+  <div class="ticker-track mono text-xs text-gray-400 tracking-widest">
+    <span class="px-6">CONTENT AUTOMATION ◆ COMMUNITY GROWTH ◆ WEB3 CAMPAIGNS ◆ GAMING CONTENT ◆ AI WORKFLOWS ◆ ANALYTICS &amp; REPORTING ◆ DISCORD &amp; TELEGRAM GROWTH ◆</span>
+    <span class="px-6">CONTENT AUTOMATION ◆ COMMUNITY GROWTH ◆ WEB3 CAMPAIGNS ◆ GAMING CONTENT ◆ AI WORKFLOWS ◆ ANALYTICS &amp; REPORTING ◆ DISCORD &amp; TELEGRAM GROWTH ◆</span>
+  </div>
+</div>
+
+<!-- ABOUT / COMPARISON -->
+<section id="about" class="py-24 px-6">
+  <div class="max-w-6xl mx-auto">
+
+    <p class="mono text-xs accent-lime text-center mb-3 tracking-widest" data-aos="fade-up">// WHY HIRE ME</p>
+    <h2 class="text-4xl md:text-5xl font-bold text-center mb-16" data-aos="fade-up">
+      Two Ways To Run Social
+    </h2>
+
+    <div class="grid md:grid-cols-2 gap-8">
+
+      <div class="bracket p-8" data-aos="fade-right">
+        <h3 class="text-xl font-semibold mb-6 text-gray-400 mono tracking-wide">STANDARD APPROACH</h3>
+        <ul class="space-y-3 text-gray-500">
+          <li>✕ Manual posting, one platform at a time</li>
+          <li>✕ Limited or no automation</li>
+          <li>✕ Basic, templated content</li>
+          <li>✕ Minimal analytics</li>
+          <li>✕ Slow to react to trends</li>
+        </ul>
+      </div>
+
+      <div class="bracket p-8" data-aos="fade-left">
+        <h3 class="text-xl font-semibold mb-6 accent-lime mono tracking-wide">MY APPROACH</h3>
+        <ul class="space-y-3 text-gray-200">
+          <li><span class="accent-lime">✓</span> AI-generated content at scale</li>
+          <li><span class="accent-lime">✓</span> Multi-platform automation pipelines</li>
+          <li><span class="accent-lime">✓</span> Systematic community growth</li>
+          <li><span class="accent-lime">✓</span> Lead generation built in</li>
+          <li><span class="accent-lime">✓</span> Full analytics &amp; reporting</li>
+          <li><span class="accent-lime">✓</span> Web3 campaign management</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TECH STACK -->
+<section class="py-24 px-6 bg-black/20">
+  <div class="max-w-7xl mx-auto">
+
+    <p class="mono text-xs accent-lime text-center mb-3 tracking-widest" data-aos="fade-up">// STACK</p>
+    <h2 class="text-4xl md:text-5xl font-bold text-center mb-16" data-aos="fade-up">
+      AI Tech Stack
+    </h2>
+
+    <div class="grid md:grid-cols-4 gap-6">
+
+      <div class="bracket p-7" data-aos="fade-up">
+        <h3 class="mono text-xs accent-lime tracking-wider mb-4">AI TOOLS</h3>
+        <p class="text-gray-300 leading-relaxed">ChatGPT<br>Claude<br>Gemini<br>Perplexity</p>
+      </div>
+
+      <div class="bracket p-7" data-aos="fade-up" data-aos-delay="100">
+        <h3 class="mono text-xs accent-magenta tracking-wider mb-4">DESIGN</h3>
+        <p class="text-gray-300 leading-relaxed">Canva AI<br>Midjourney<br>Leonardo<br>Photoshop</p>
+      </div>
+
+      <div class="bracket p-7" data-aos="fade-up" data-aos-delay="200">
+        <h3 class="mono text-xs accent-amber tracking-wider mb-4">VIDEO</h3>
+        <p class="text-gray-300 leading-relaxed">CapCut AI<br>Kling<br>Runway<br>Pika</p>
+      </div>
+
+      <div class="bracket p-7" data-aos="fade-up" data-aos-delay="300">
+        <h3 class="mono text-xs text-gray-300 tracking-wider mb-4">AUTOMATION</h3>
+        <p class="text-gray-300 leading-relaxed">Make.com<br>Zapier<br>n8n<br>Metricool</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- WORKFLOW -->
+<section class="py-24 px-6">
+  <div class="max-w-6xl mx-auto">
+
+    <p class="mono text-xs accent-lime text-center mb-3 tracking-widest" data-aos="fade-up">// PIPELINE</p>
+    <h2 class="text-4xl md:text-5xl font-bold text-center mb-16" data-aos="fade-up">
+      Automation Workflow
+    </h2>
+
+    <div class="bracket p-8 md:p-10">
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-6 text-center">
+
+        <div data-aos="fade-up" data-aos-delay="0">
+          <div class="mono accent-lime text-sm mb-2">01</div>
+          <div class="text-2xl mb-2">💡</div>
+          <div class="text-sm text-gray-300">Content Idea</div>
+        </div>
+        <div data-aos="fade-up" data-aos-delay="80">
+          <div class="mono accent-lime text-sm mb-2">02</div>
+          <div class="text-2xl mb-2">🤖</div>
+          <div class="text-sm text-gray-300">AI Creation</div>
+        </div>
+        <div data-aos="fade-up" data-aos-delay="160">
+          <div class="mono accent-lime text-sm mb-2">03</div>
+          <div class="text-2xl mb-2">🎨</div>
+          <div class="text-sm text-gray-300">Design &amp; Video</div>
+        </div>
+        <div data-aos="fade-up" data-aos-delay="240">
+          <div class="mono accent-lime text-sm mb-2">04</div>
+          <div class="text-2xl mb-2">📅</div>
+          <div class="text-sm text-gray-300">Auto Schedule</div>
+        </div>
+        <div data-aos="fade-up" data-aos-delay="320">
+          <div class="mono accent-lime text-sm mb-2">05</div>
+          <div class="text-2xl mb-2">📈</div>
+          <div class="text-sm text-gray-300">Analytics Report</div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- WHAT I CAN DO -->
+<section class="py-24 px-6 bg-black/20">
+  <div class="max-w-6xl mx-auto">
+
+    <p class="mono text-xs accent-lime text-center mb-3 tracking-widest" data-aos="fade-up">// SCOPE OF WORK</p>
+    <h2 class="text-4xl md:text-5xl font-bold text-center mb-16" data-aos="fade-up">
+      What I Can Do For EOAS
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+
+      <div class="bracket p-8" data-aos="fade-up">
+        <h3 class="text-xl font-semibold mb-4">🎮 Gaming Content</h3>
+        <p class="text-gray-400 leading-relaxed">
+          New to gaming-specific production, but a fast learner with a sharp eye for what
+          gaming audiences respond to. Ready to grow into gameplay highlights, character
+          reveals, lore content, patch notes, and trailers — improving with every release.
+        </p>
+      </div>
+
+      <div class="bracket p-8" data-aos="fade-up" data-aos-delay="100">
+        <h3 class="text-xl font-semibold mb-4">💎 Web3 Marketing</h3>
+        <p class="text-gray-400 leading-relaxed">
+          Early in my Web3 journey and motivated to learn fast. Building hands-on experience
+          with NFT campaigns, whitelist growth, airdrops, token awareness, and community
+          events as I take on real work.
+        </p>
+      </div>
+
+      <div class="bracket p-8" data-aos="fade-up" data-aos-delay="200">
+        <h3 class="text-xl font-semibold mb-4">🚀 Community Growth</h3>
+        <p class="text-gray-400 leading-relaxed">
+          Discord growth, Telegram growth, creator partnerships, engagement and retention systems.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-24 px-6">
+  <div class="max-w-4xl mx-auto">
+
+    <p class="mono text-xs accent-lime text-center mb-3 tracking-widest" data-aos="fade-up">// GET IN TOUCH</p>
+    <h2 class="text-4xl md:text-6xl font-bold text-center mb-6" data-aos="fade-up">
+      Let's Build EOAS Together
+    </h2>
+    <p class="text-center text-gray-400 mb-14 max-w-xl mx-auto" data-aos="fade-up" data-aos-delay="100">
+      Ready to help Elements of a Soul become one of the biggest Web3 MMORPG projects in the industry.
+    </p>
+
+    <div class="bracket p-8 md:p-12" data-aos="fade-up" data-aos-delay="150">
+
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10 pb-10 border-b border-white/10">
+        <div>
+          <h3 class="text-2xl font-semibold mb-3">👤 Ram Bachan Mahato</h3>
+          <p class="text-gray-400 mb-1">📍 Old Tbilisi, Georgia</p>
+          <p class="text-gray-400 mb-1">🚀 AI-Powered Social Media Manager</p>
+          <p class="text-gray-400">🎮 Web3 Gaming Growth Specialist</p>
+        </div>
+        <div class="flex flex-col gap-3 w-full md:w-auto md:items-end">
+          <a href="mailto:rmahato5@seu.edu.ge" class="w-full md:w-auto px-6 py-3 rounded btn-primary text-center">Email Me Directly</a>
+          <button id="copy-btn" onclick="copyEmail()" class="w-full md:w-auto px-6 py-3 rounded btn-ghost mono text-xs break-all">rmahato5@seu.edu.ge — copy</button>
+          <p class="mono text-[10px] text-gray-500 text-center md:text-right">opens your phone or computer's mail app</p>
+        </div>
+      </div>
+
+      <p class="mono text-xs text-gray-500 tracking-wider mb-6">// SEND A DIRECT MESSAGE — OPENS YOUR EMAIL APP, ADDRESSED TO ME</p>
+
+      <form id="contact-form" onsubmit="sendMessage(event)" class="grid gap-5">
+        <div class="grid md:grid-cols-2 gap-5">
+          <div>
+            <label class="mono text-xs text-gray-500 block mb-2">YOUR NAME</label>
+            <input id="cf-name" type="text" required placeholder="Jane Doe" class="w-full px-4 py-3 rounded">
+          </div>
+          <div>
+            <label class="mono text-xs text-gray-500 block mb-2">YOUR EMAIL</label>
+            <input id="cf-email" type="email" required placeholder="jane@studio.com" class="w-full px-4 py-3 rounded">
+          </div>
+        </div>
+        <div>
+          <label class="mono text-xs text-gray-500 block mb-2">MESSAGE</label>
+          <textarea id="cf-message" required rows="4" placeholder="Tell me about your project..." class="w-full px-4 py-3 rounded"></textarea>
+        </div>
+        <button type="submit" class="btn-primary w-full sm:w-auto px-8 py-4 rounded sm:justify-self-start mt-2">Send Message →</button>
+        <p id="form-note" class="mono text-xs text-gray-500"></p>
+      </form>
+
+    </div>
+
+  </div>
+</section>
+
+<footer class="py-10 px-6 border-t border-white/10 text-center">
+  <p class="mono text-xs text-gray-500">© 2026 RAM BACHAN MAHATO — OLD TBILISI, GEORGIA</p>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init({ duration: 800, once: true });
+
+function copyEmail(){
+  const btn = document.getElementById('copy-btn');
+  const original = btn.textContent;
+  navigator.clipboard.writeText('rmahato5@seu.edu.ge').then(function(){
+    btn.textContent = 'COPIED ✓';
+    setTimeout(function(){ btn.textContent = original; }, 2000);
+  }).catch(function(){
+    btn.textContent = 'rmahato5@seu.edu.ge';
+  });
+}
+
+function sendMessage(e){
+  e.preventDefault();
+  const name = document.getElementById('cf-name').value.trim();
+  const email = document.getElementById('cf-email').value.trim();
+  const message = document.getElementById('cf-message').value.trim();
+  const note = document.getElementById('form-note');
+
+  if(!name || !email || !message){
+    note.textContent = 'Please fill in all fields.';
+    note.style.color = '#ff3d81';
+    return;
+  }
+
+  const subject = encodeURIComponent('Project inquiry from ' + name);
+  const body = encodeURIComponent('Name: ' + name + '\r\nEmail: ' + email + '\r\n\r\nMessage:\r\n' + message);
+
+  note.textContent = 'Opening your email app...';
+  note.style.color = '#8b93a3';
+
+  window.location.href = 'mailto:rmahato5@seu.edu.ge?subject=' + subject + '&body=' + body;
+}
+</script>
+
+</body>
+</html>
